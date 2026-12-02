@@ -1,0 +1,58 @@
+# The 16 failed jobs of 2026-11-28 in build-20261123-170212.log: each failure line and the error lines after it, with paths replaced.
+# All 16 modules were compiled again, without error, by the run that started 2026-11-29 10:34:29 (build-20261129-103429.log).
+
+✖ [174911/175904] Building Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ActReadAtStatement (3628s)
+error: interrupted system call (error code: 4, interrupted system call)
+  file: <PROJECT>/.lake/build/ir/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ActReadAtStatement.setup.json
+✖ [174912/175904] Building Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.HeckeGaloisCriteria.OptInEqSome (3670s)
+info: stderr:
+failed to write '<PROJECT>/.lake/build/lib/lean/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/HeckeGaloisCriteria/OptInEqSome.olean': failed to create file '<PROJECT>/.lake/build/lib/lean/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/HeckeGaloisCriteria/OptInEqSome.olean'
+error: Lean exited with code 1
+✖ [174913/175904] Building Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.HeckeGaloisCriteria.LengthLeOfSpan (3682s)
+info: stderr:
+failed to write '<PROJECT>/.lake/build/lib/lean/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/HeckeGaloisCriteria/LengthLeOfSpan.olean': failed to create file '<PROJECT>/.lake/build/lib/lean/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/HeckeGaloisCriteria/LengthLeOfSpan.olean'
+error: Lean exited with code 1
+✖ [174914/175904] Building Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.CenRatAtStatement (3669s)
+info: stderr:
+failed to write '<PROJECT>/.lake/build/lib/lean/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CenRatAtStatement.olean': failed to create file '<PROJECT>/.lake/build/lib/lean/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CenRatAtStatement.olean'
+error: Lean exited with code 1
+✖ [174915/175904] Building Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.RealInExistsStatement (3786s)
+info: stderr:
+failed to write '<PROJECT>/.lake/build/lib/lean/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RealInExistsStatement.olean': failed to create file '<PROJECT>/.lake/build/lib/lean/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/RealInExistsStatement.olean'
+error: Lean exited with code 1
+✖ [174916/175904] Building Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ScalRows (3685s)
+info: stderr:
+failed to write '<PROJECT>/.lake/build/lib/lean/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ScalRows.olean': failed to create file '<PROJECT>/.lake/build/lib/lean/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ScalRows.olean'
+error: Lean exited with code 1
+✖ [174917/175904] Building Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SelectedSideRealizationStatement (3771s)
+info: stderr:
+failed to write '<PROJECT>/.lake/build/lib/lean/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SelectedSideRealizationStatement.olean': failed to create file '<PROJECT>/.lake/build/lib/lean/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SelectedSideRealizationStatement.olean'
+error: Lean exited with code 1
+✖ [174918/175904] Building Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.SelectedLowerMapThirdStage (3850s)
+info: stderr:
+failed to write '<PROJECT>/.lake/build/lib/lean/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SelectedLowerMapThirdStage.olean': failed to create file '<PROJECT>/.lake/build/lib/lean/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/SelectedLowerMapThirdStage.olean'
+error: Lean exited with code 1
+✖ [174919/175904] Building Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LevelFinEMemDivisorStandard (27945s)
+error: interrupted system call (error code: 4, interrupted system call)
+  file: <PROJECT>/.lake/build/ir/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/LevelFinEMemDivisorStandard.setup.json
+✖ [174920/175904] Building Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.MtInputOfStatement (27945s)
+error: interrupted system call (error code: 4, interrupted system call)
+  file: <PROJECT>/.lake/build/ir/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/MtInputOfStatement.setup.json
+✖ [174921/175904] Building Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ImportsMoreBisStatement (27945s)
+error: interrupted system call (error code: 4, interrupted system call)
+  file: <PROJECT>/.lake/build/ir/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ImportsMoreBisStatement.setup.json
+✖ [174922/175904] Building Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.AtMemStatement (27945s)
+error: interrupted system call (error code: 4, interrupted system call)
+  file: <PROJECT>/.lake/build/ir/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/AtMemStatement.setup.json
+✖ [174923/175904] Building Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.CenIntAtStatement (27945s)
+error: interrupted system call (error code: 4, interrupted system call)
+  file: <PROJECT>/.lake/build/ir/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/CenIntAtStatement.setup.json
+✖ [174924/175904] Building Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.IsTameMuPlGwStatement (27945s)
+error: interrupted system call (error code: 4, interrupted system call)
+  file: <PROJECT>/.lake/build/ir/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/IsTameMuPlGwStatement.setup.json
+✖ [174925/175904] Building Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.XiUnrAtStatement (27945s)
+error: interrupted system call (error code: 4, interrupted system call)
+  file: <PROJECT>/.lake/build/ir/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/XiUnrAtStatement.setup.json
+✖ [174926/175904] Building Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ImportsMoreTailStatement (27944s)
+error: interrupted system call (error code: 4, interrupted system call)
+  file: <PROJECT>/.lake/build/ir/Development/AutomorphicArithmetic/ThetaCorrespondence/ThetaPairLifts/ThirdPlaceSeries/ImportsMoreTailStatement.setup.json
