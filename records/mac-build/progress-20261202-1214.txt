@@ -1,0 +1,40 @@
+# Snapshot of the local build after it finished, taken 2026-12-02 12:14 CST (2026-12-02T18:14Z).
+# Output of scripts/06_progress.sh.
+
+== Build snapshot 2026-12-02 12:15:03
+work directory: <WORKDIR>
+state: NOT RUNNING
+runs so far: 19   last entries of the status file:
+  START 2026-11-29 19:54:00 epoch=1796003640 threads=6 log=<WORKDIR>/logs/build-20261129-195400.log
+  END 2026-12-01 14:31:25 epoch=1796157085 rc=0
+
+== Modules
+compiled: 175187 of 175187 (100.00%)
+FAILED jobs: 16 line(s) in all build logs, 16 distinct target(s)
+  failed: Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.HeckeGaloisCriteria.LengthLeOfSpan
+  failed: Development.AutomorphicArithmetic.Foundations.GaloisRepresentations.HeckeGaloisCriteria.OptInEqSome
+  failed: Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ActReadAtStatement
+  failed: Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.AtMemStatement
+  failed: Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.CenIntAtStatement
+  failed: Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.CenRatAtStatement
+  failed: Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ImportsMoreBisStatement
+  failed: Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.ImportsMoreTailStatement
+  failed: Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.IsTameMuPlGwStatement
+  failed: Development.AutomorphicArithmetic.ThetaCorrespondence.ThetaPairLifts.ThirdPlaceSeries.LevelFinEMemDivisorStandard
+current log: <WORKDIR>/logs/build-20261129-195400.log
+  compiled in this run: 7543   jobs with warnings (including replayed ones): 104045
+  last job line: ✔ [183902/183903] Built Main (1514s)
+
+== Rate
+current run: 7543 modules in 42.62 h with 6 jobs = 177 modules/hour
+last 15 minutes: 0 modules = 0 modules/hour
+every source file has a compiled module.
+
+== Compiler processes
+lean: 0   leanchecker: 0
+
+== Memory and disk
+cores: 10   memory: 24 GB   load: 3.72 3.89 3.89
+  System-wide memory free percentage: 44%
+  swap: total = 8192.00M  used = 7647.44M  free = 544.56M  (encrypted)
+free disk in the work directory's filesystem: 2316 GB
